@@ -29,6 +29,8 @@ if(scores > Hscores){
 }
 else if(scores === 0){
     mas.textContent = '💥 You lost the game...';
+    // body.classList.remove('bg-black');
+    body.classList.add('bg-red-900');
 }
 else if(guesss !== secretnumber){
     mas.textContent = guesss > secretnumber ? '📈 Too High...' : '📉 Too Low...';
